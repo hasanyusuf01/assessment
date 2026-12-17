@@ -1,0 +1,21 @@
+{
+  "clip": "clip-000360-277cdcbf.mp4",
+  "start": 19.0,
+  "end": 38.0,
+  "events": [
+    {
+      "trigger": 24.0,
+      "relative_start": -5.0,
+      "relative_end": 14.0,
+      "missing_pre": 0.0,
+      "missing_post": 0.0
+    },
+    {
+      "trigger": 28.0,
+      "relative_start": -9.0,
+      "relative_end": 10.0,
+      "missing_pre": 0.0,
+      "missing_post": 0.0
+    }
+  ]
+}

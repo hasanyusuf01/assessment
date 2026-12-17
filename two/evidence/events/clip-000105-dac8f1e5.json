@@ -1,0 +1,14 @@
+{
+  "clip": "clip-000105-dac8f1e5.mp4",
+  "start": 2.0,
+  "end": 17.0,
+  "events": [
+    {
+      "trigger": 7.0,
+      "relative_start": -5.0,
+      "relative_end": 10.0,
+      "missing_pre": 0.0,
+      "missing_post": 0.0
+    }
+  ]
+}

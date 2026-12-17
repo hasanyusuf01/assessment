@@ -1,0 +1,14 @@
+{
+  "clip": "clip-000016-717ef562.mp4",
+  "start": 0.0,
+  "end": 4.0,
+  "events": [
+    {
+      "trigger": 1.067,
+      "relative_start": -1.067,
+      "relative_end": 2.933,
+      "missing_pre": 3.933,
+      "missing_post": 7.067
+    }
+  ]
+}
