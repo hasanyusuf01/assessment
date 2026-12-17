@@ -17,15 +17,9 @@ def run(args, writer):
 
     common = ["ffmpeg", "-hide_banner", "-loglevel", "warning", "-nostdin"]
 
-    receive = common + ["-probesize", "32768", "-analyzeduration", "100000",
-                        "-threads", "1", "-f", "mpegts", "-i", url,
-                        "-an", "-pix_fmt", "rgb24", "-fps_mode", "passthrough",
-                        "-f", "rawvideo", "pipe:1"]
+    receive = common + ["-probesize", "32768", "-analyzeduration", "100000","-threads", "1", "-f", "mpegts", "-i", url,"-an", "-pix_fmt", "rgb24", "-fps_mode", "passthrough","-f", "rawvideo", "pipe:1"]
 
-    send = common + ["-re", "-stream_loop", "-1", "-i", str(args.source), "-an",
-                     "-vf", f"fps={RATE},scale={WIDTH}:{HEIGHT}", "-c:v", "libx264",
-                     "-preset", "ultrafast", "-tune", "zerolatency", "-g", "25",
-                     "-f", "mpegts", url + "?pkt_size=1316"]
+    send = common + ["-re", "-stream_loop", "-1", "-i", str(args.source), "-an","-vf", f"fps={RATE},scale={WIDTH}:{HEIGHT}", "-c:v", "libx264","-preset", "ultrafast", "-tune", "zerolatency", "-g", "25","-f", "mpegts", url + "?pkt_size=1316"]
                      
     print("Receiver:", subprocess.list2cmdline(receive), flush=True)
     print("Sender:", subprocess.list2cmdline(send), flush=True)
